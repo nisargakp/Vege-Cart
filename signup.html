@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>signup</title>
+    <style>
+        body {
+        font-family: 'Poppins', sans-serif;
+        background: linear-gradient(to right, #f5e6f7, #ecb0da);
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 0;
+    }
+
+    form {
+        background: white;
+        padding: 30px 40px;
+        border-radius: 15px;
+        box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+        width: 400px;
+    }
+ fieldset {
+       
+         border: 1px solid ;
+        padding: 20px;
+        border-radius: 10px;
+        
+    } 
+
+    legend {
+        font-size: 20px; 
+        font-weight: bold;
+        color: #333;
+        margin-bottom: 20px;
+    } 
+
+    .form-row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 15px;
+    }
+
+    label {
+        font-weight:bold;
+        color: #333;
+    }
+
+    input {
+        
+        padding: 8px;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        outline: none;
+        transition: 0.3s;
+    }
+
+
+
+    button {
+        width: 48%;
+        padding: 10px;
+        border: none;
+        border-radius: 8px;
+        color: white;
+        font-weight: bold;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    button[type="submit"] {
+        background-color: #4CAF50;
+    }
+
+    button[type="submit"]:hover {
+        background-color: #3e8e41;
+    }
+
+    button[type="reset"] {
+        background-color: #f44336;
+    }
+
+    button[type="reset"]:hover {
+        background-color: #c62828;
+    }
+    </style>
+</head>
+<body>
+    <form>
+        <fieldset>
+            <legend>SignUp</legend>
+             <label for="usernane">Username</label>
+            <input type="text" placeholder="Enter Username"  name="Name" id="usernane" required>
+            <br><br>
+             <label for="email">Email</label>
+            <input type="email" placeholder="Enter Email" name="Email" id="email" required>
+            <br><br>
+             <label for="password">Password</label>
+            <input type="password" placeholder="Enter Password" id="password" name="Password" required>
+            <br><br>
+            <label for="phno">Phone Number</label>
+            <input type="tel" name="Phno" id="phno" placeholder="Enter Phone number" minlength="10" maxlength="10" required>
+             <br><br>
+            <label for="dob">DOB</label> 
+            <input type="date" name="Dob" id="dob">
+            <br><br>
+             <label for="age">Age</label>
+            <input type="number" placeholder=" Enter Age"name="Age" id="age">
+            <br><br>
+              <label for="gender">Gender</label>
+            <input type="radio" name="gender" value="Male">Male
+            <input type="radio" name="gender" value="Female">Female
+            <input type="radio" name="gender" value="Others">Others
+            <br><br>
+            <button type="submit">Submit</button>
+             <button type="reset">Reset</button>
+            
+        </fieldset>
+    </form>
+</body>
+
+ <script src="./signup.js"></script>
+</html>

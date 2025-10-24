@@ -1,0 +1,124 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: #f6f7f8;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.header{
+    height: 50px;
+    width: 100%;
+    background: #bdffb8;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+.header aside{
+    width: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.header h2{
+   color:rgb(23, 23, 23);
+
+}
+.header aside a{
+    color: black;
+    text-decoration: none;
+    font-size: 19px;
+
+}
+/*----------------- header Container-----------------------*/
+.cartMainContainer {
+  max-width: 1000px;
+  margin: auto;
+  padding: 30px;
+}
+.cartMainContainer h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 22px;
+  border-bottom: 2px solid;
+}
+.cartMainContainer #cartItems {
+  display: flex;
+  height: 300px;
+  flex-wrap: wrap;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+.cartMainContainer #cartItems article {
+  height: 50px;
+  width: 200px;
+  background-color: #ccc;
+  display: flex;
+  flex-wrap: wrap;
+  width: 300px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+}
+
+/* Cart Main Container CSS Ends Here */ 
+
+/* Cart Summary CSS Starts Here */ 
+
+
+.cartSummary {
+  width: 320px;
+  margin: 100px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 12px;
+  text-align: center;
+}
+.cartSummary h2 {
+  font-size: 25px;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+.cartSummary button {
+  display: inline-block;
+  margin: 10px 8px;
+  padding: 10px 20px;
+  font-size: 15px;
+  font-weight: 500;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+#checkout {
+  background-color:rgb(126, 250, 133);
+  color: white;
+}
+#clearCart {
+  background-color: red;
+  color: white;
+}
+
+
+
+/*------------------cart container-------------------------*/
+.footer{
+        height: 50px;
+        width: 100%;
+        background:linear-gradient(90deg,rgba(80, 155, 42, 1) 0%, rgb(7, 107, 49) 50%, rgba(237, 221, 83, 1) 100%);
+        position:fixed ;
+        bottom: 0%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+}
+/*------------------------footer------------------------------*/

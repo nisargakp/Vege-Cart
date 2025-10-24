@@ -1,0 +1,130 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.headerContainer2 {
+  height: 50px;
+  width: 100%;
+  /* background: linear-gradient(to right, #1d976c, #93f9b9); */
+  background: linear-gradient(to right, #81C784, #C8E6C9);
+  display: flex;
+  padding: 10px;
+  align-items: center;
+  justify-content: space-between;
+}
+.headerContainer2 aside {
+  width: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+.headerContainer h2 {
+  color: gainsboro;
+}
+.headerContainer2 aside a {
+  color: black;
+  text-decoration: none;
+  font-size: 19px;
+}
+
+.headerContainer2 aside a:hover {
+  border-bottom: 2px solid aliceblue;
+}
+
+/*---------------------header ends ---------------------------*/
+.headerContainer {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  flex-direction: column;
+  padding: 10px 30px;
+  text-align: center;
+  /* background-color: #c3edc3; */
+   background: linear-gradient(to right, #f0f4f8, #d9e6f2);
+   gap:20px;
+}
+
+.Catagorybtn{
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+  width: 100%;
+  padding-top: 30px;
+}
+.Catagory {
+  width: 150px;
+  height: 30px;
+  border-radius: 30px;
+  background-color:beige;
+  color:black;
+  border: 2px solid gray;
+  font-family: "Times New Roman", Times, serif;
+  font-size: larger;
+}
+.Catagory:hover{
+    transform: scale(1.1, 1.1);
+    background-color: #f9cb93;
+}
+
+/*------------------ header container-------------------*/
+
+.MainProductsContainer{
+  height: 700px;
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-evenly;
+  gap: 10px;
+}
+.MainProductsContainer .Products{
+  background-color: aliceblue;
+  height: 300px;
+  width: 250px;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+}
+.Products img{
+  height: 150px;
+  width: 150px;
+  border-radius: 20px;
+
+}
+.Products button{
+   height: 30px;
+  width: 100px;
+  border: none;
+  border-radius: 20px;
+  background-color: #00b09b;
+  color: aliceblue;
+  font-weight: 700;
+  font-size: 15px;
+}
+.Products button:hover{
+  background-color: red;
+  transform: scale(1 1 1 1);
+}
+/*-------------------main Product container---------------*/
+footer {
+ /* position: fixed;*/
+  bottom: 0;
+  width: 100%;
+  height: 40px;
+  background: linear-gradient(
+    to right,
+    green,
+    rgb(91, 235, 91),
+    rgb(160, 235, 160)
+  );
+  text-align: center;
+  font-size: larger;
+  color: aliceblue;
+  padding: 5px;
+}
+/*-------------------- footer ends -----------------------------*/

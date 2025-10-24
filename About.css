@@ -1,0 +1,100 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.navbarContainer {
+  height: 70px;
+  width: 100%;
+  background: linear-gradient(to right, #00b09b, #96c93d);
+  display: flex;
+}
+.navbarContainer .logoblock {
+  flex-basis: 15%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.navbarContainer .logoblock img {
+  height: 60px;
+  width: 100px;
+  border-radius: 20px;
+}
+.navbarContainer .menublock {
+  height: 70px;
+  flex-basis: 85%;
+}
+.navbarContainer .menublock ul {
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  list-style-type: none;
+}
+.navbarContainer .menublock ul li a {
+  color: aliceblue;
+  text-decoration: none;
+  font-size: 19px;
+}
+.navbarContainer .menublock ul li a:hover {
+  border-bottom: 2px solid aliceblue;
+}
+/*-----------------navbar ends ---------------*/
+.about {
+   display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px;
+    min-height: 80vh;
+}
+
+.about-content {
+    flex: 1;
+    min-width: 300px;
+    max-width: 800px;
+    padding: 20px;
+    
+}
+
+.about-content h2 {
+    color: #2d7a2d;
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+.about-content h3 {
+    font-size: 30px;
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+.about-content p {
+    line-height: 1.6;
+    margin-bottom: 15px;
+    font-size: 25px;
+    color: #333;
+}
+
+.about-image img {
+    width: 800px;
+    border-radius: 15px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+/*-----------------main container--------------*/
+footer {
+ /* position: fixed;*/
+  bottom: 0;
+  width: 100%;
+  height: 40px;
+  background: linear-gradient(
+    to right,
+    green,
+    rgb(91, 235, 91),
+    rgb(160, 235, 160)
+  );
+  text-align: center;
+  font-size: larger;
+  color: aliceblue;
+  padding: 5px;
+}
+/*---------------------footer ends----------------------------*/
